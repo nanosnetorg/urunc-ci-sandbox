@@ -31,3 +31,4 @@ jobs:
           days-before-pr-close: 15
           exempt-issue-labels: 'design,dev,enhancement,documentation,bug,feature,mentorship'
           exempt-pr-labels: 'ok-to-test,takeover'
+# sandbox test: trailers on a workflow change
